@@ -1,8 +1,4 @@
-# Meeting Minutes ??Project name??
 
-| Reference | Version | Meeting/Sub-project name |
-|--------|--------| --------|
-|  xxx      |   X.y     | XXX |  
 
 
 | Date and time | Rapporteur | Location |
